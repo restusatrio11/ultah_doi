@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="start-screen" class="overlay">
+        <div class="glass-card">
+            <h1>Special Gift for You</h1>
+            <p>Buka volumenya dan tekan tombol di bawah yaa...</p>
+            <button id="start-btn">Mulai Cerita ❤️</button>
+        </div>
+    </div>
+
+    <div id="game-container">
+        <div id="character-container">
+            <img id="character-img" src="karakter/senyum.png" alt="Karakter">
+        </div>
+
+        <div id="dialogue-box">
+            <div id="name-plate">Seseorang</div>
+            <div id="text-container">
+                <p id="dialogue-text"></p>
+            </div>
+            <div id="choices-container"></div>
+            <div id="vn-controls">
+                <span>Skip</span>
+                <span>Auto</span>
+                <span>Save</span>
+                <span>Load</span>
+                <span>Prefs</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="gift-modal" class="modal hidden">
+        <div class="glass-card">
+            <h2>HBD Love! 🎂</h2>
+            <p>Ini hadiah kecil buat kamu...</p>
+            <div class="gift-box">🎁</div>
+            <p class="gift-hint">Klik 3x untuk membuka kado... ✨</p>
+            <p class="gift-message" style="display:none;">Ini hadiah spesial buat kamu!</p>
+            <button id="close-gift" class="hidden">Terima Kasih ❤️</button>
+        </div>
+    </div>
+
+    <div id="carousel-modal" class="modal hidden">
+        <div class="carousel-content">
+            <div id="photo-display"></div>
+            <div id="final-message" class="hidden">
+                <p>Kamu adalah kotaku selamanya adalah rumahku...</p>
+                <p>Terima kasih sama Restu terus ❤️</p>
+                <button id="restart-game" style="margin-top: 20px;">Selesai ❤️</button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="lagunya.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
